@@ -12,6 +12,9 @@
 
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Kiyú Adventures</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Geführte Ausritte an den Klippen und am Strand von Kiyú, Uruguay – mit Guide auf Deutsch, English, Español.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,6 +57,7 @@ a{color:inherit}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:18px}
 .brand{font-family:var(--f-display);font-weight:800;font-size:1.25rem;color:#fff7ea;text-decoration:none;letter-spacing:-.01em}
 .brand span{color:#ffd3a8}
+.brand{display:inline-flex;align-items:center;gap:.5em}.brand-mark{width:34px;height:34px;border-radius:9px;flex:none}
 .langs{display:flex;gap:4px;background:rgba(20,15,20,.28);padding:4px;border-radius:999px;backdrop-filter:blur(6px)}
 .langs button{border:0;background:transparent;color:#fff7ea;font:600 .82rem var(--f-body);padding:6px 11px;border-radius:999px;cursor:pointer}
 .langs button[aria-pressed="true"]{background:#fff7ea;color:#2a1d1a}
@@ -215,7 +219,7 @@ body.lb-open{overflow:hidden}
 <header class="hero" id="top">
   <nav class="nav" aria-label="Hauptnavigation">
     <div class="wrap">
-      <a class="brand" href="#top">Kiyú <span>Adventures</span></a>
+      <a class="brand" href="#top"><img class="brand-mark" src="favicon.svg" width="34" height="34" alt="">Kiyú <span>Adventures</span></a>
       <div class="langs" role="group" aria-label="Sprache">
         <button type="button" data-lang="de" aria-pressed="true">DE</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
